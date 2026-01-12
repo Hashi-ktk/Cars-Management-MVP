@@ -55,8 +55,9 @@ build/
 develop-eggs/
 eggs/
 .eggs/
-lib/
-lib64/
+# lib/ - commented out: conflicts with Next.js /lib folder
+# lib64/ - uncomment if needed for Python
+!lib/
 parts/
 sdist/
 var/
