@@ -1,0 +1,74 @@
+{
+  "docs": [
+    {
+      "id": "doc-001-uuid-abcd-1234",
+      "name": "Vehicle Maintenance Guide 2024.pdf",
+      "pages": 45,
+      "upload_date": "2025-01-10",
+      "user_id": "admin",
+      "chunks": 128
+    },
+    {
+      "id": "doc-002-uuid-efgh-5678",
+      "name": "Car Insurance Policy.pdf",
+      "pages": 12,
+      "upload_date": "2025-01-08",
+      "user_id": "admin",
+      "chunks": 34
+    },
+    {
+      "id": "doc-003-uuid-ijkl-9012",
+      "name": "Engine Specifications Manual.pdf",
+      "pages": 78,
+      "upload_date": "2025-01-05",
+      "user_id": "admin",
+      "chunks": 215
+    },
+    {
+      "id": "doc-004-uuid-mnop-3456",
+      "name": "Safety Compliance Report.pdf",
+      "pages": 23,
+      "upload_date": "2025-01-03",
+      "user_id": "admin",
+      "chunks": 67
+    },
+    {
+      "id": "doc-005-uuid-qrst-7890",
+      "name": "Fleet Management Overview.pdf",
+      "pages": 56,
+      "upload_date": "2024-12-28",
+      "user_id": "admin",
+      "chunks": 156
+    },
+    {
+      "id": "70648b0e-8e5b-4b75-a4a5-088093c6c676",
+      "name": "Shayan-Ahmed-AI-Engineer-resume-2026-01-05-232117.pdf",
+      "pages": 47,
+      "upload_date": "2026-01-12",
+      "user_id": "admin",
+      "chunks": 141
+    },
+    {
+      "id": "cf7a078d-566c-4cde-a07d-3b8322286635",
+      "name": "Shayan-Ahmed-AI-Engineer-resume-2026-01-05-232117.pdf",
+      "pages": 14,
+      "upload_date": "2026-01-12",
+      "user_id": "admin",
+      "chunks": 42
+    },
+    {
+      "id": "2b910dc5-692b-44a9-8dc2-682c23901bd4",
+      "name": "Shayan-Ahmed-AI-Engineer-resume-2026-01-05-232117.pdf",
+      "pages": 7,
+      "upload_date": "2026-01-12",
+      "user_id": "admin",
+      "chunks": 21
+    }
+  ],
+  "stats": {
+    "total_docs": 8,
+    "total_pages": 282,
+    "total_chunks": 804,
+    "last_upload": "2026-01-12"
+  }
+}
